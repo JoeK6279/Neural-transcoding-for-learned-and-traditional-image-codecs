@@ -1,0 +1,33 @@
+root: "/work/chiahaok/log_lidar"
+exp_name: "transcode_adapter_v2_sfma_jpeg"
+
+model: 'transcode_adapter_jpeg'
+decoder: 'tic_hp_sfma'
+
+#{tic_hp, bmshj2018-hyperprior, cheng2020-attn, tic_hp_sfma, bmshj2018-hyperprior_sfma}
+
+
+loss: 'a'
+
+dataset: "kodak"
+dataset_path: "/work/dataset/flicker/"
+kodak_path: "/work/dataset/kodak/"
+
+checkpoint_root: "/work/cchien1999/pretrain-weight/TIC/hp/"
+comet_key:  "
+comet_project_name: 
+comet_workspace:
+comet_resume_exp_key: 
+
+epochs: 150
+learning_rate: 2.e-4
+num_workers: 4
+batch_size: 30
+test_batch_size: 1
+patch_size: 256
+cuda: True
+gpu_id: 0
+save: True
+clip_max_norm: 0.5
+seed: 42
+

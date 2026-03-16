@@ -1,0 +1,5 @@
+Requirement already satisfied: pyopenssl in /home/pc3440/anaconda3/envs/transcode/lib/python3.9/site-packages (25.1.0)
+Requirement already satisfied: cryptography<46,>=41.0.5 in /home/pc3440/anaconda3/envs/transcode/lib/python3.9/site-packages (from pyopenssl) (45.0.6)
+Requirement already satisfied: typing-extensions>=4.9 in /home/pc3440/anaconda3/envs/transcode/lib/python3.9/site-packages (from pyopenssl) (4.12.2)
+Requirement already satisfied: cffi>=1.14 in /home/pc3440/anaconda3/envs/transcode/lib/python3.9/site-packages (from cryptography<46,>=41.0.5->pyopenssl) (1.17.0)
+Requirement already satisfied: pycparser in /home/pc3440/anaconda3/envs/transcode/lib/python3.9/site-packages (from cffi>=1.14->cryptography<46,>=41.0.5->pyopenssl) (2.22)

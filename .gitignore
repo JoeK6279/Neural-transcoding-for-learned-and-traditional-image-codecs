@@ -1,0 +1,15 @@
+*pyc
+*so
+.DS_Store
+coco_log/*
+checkpoint.pth
+jpeg-ai-reference-software/docs/.gitattributes
+jpeg-ai-reference-software/docs/SNPE_Time_Profiling.xlsm
+jpeg-ai-reference-software/docs/template_img30.xlsm
+jpeg-ai-reference-software/docs/template.xlsm
+jpeg-ai-reference-software/docs/docx/wg1n100450.docx
+jpeg-ai-reference-software/docs/md/checkpoints.md
+jpeg-ai-reference-software/docs/md/entropy.md
+jpeg-ai-reference-software/docs/md/quality_map.md
+jpeg-ai-reference-software/docs/md/quantization.md
+jpeg-ai-reference-software/docs/ppt/VM.pptx

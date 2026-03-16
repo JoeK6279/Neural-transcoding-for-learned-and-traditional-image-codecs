@@ -1,0 +1,22 @@
+root: "/work/chiahaok/log_lidar"
+exp_name: "transcode"
+model: "bmshj2018-hyperprior"  #{tic_hp, bmshj2018-hyperprior, hp_tic_tran, tic_hp_tran}
+dataset: "kodak"
+dataset_path: "/work/dataset/flicker/"
+kodak_path: "/work/dataset/kodak/"
+checkpoint_root: "/work/chiahaok/log_lidar/checkpoint"
+comet_key:  # comet_ml setup for tracking the training/testing progress
+comet_project_name: 
+comet_workspace: 
+comet_resume_exp_key: 
+epochs: 35
+learning_rate: 1.e-4
+num_workers: 4
+batch_size: 20
+test_batch_size: 20
+patch_size: 256
+cuda: True
+gpu_id: 0
+save: True
+clip_max_norm: 1.0
+seed: 42
